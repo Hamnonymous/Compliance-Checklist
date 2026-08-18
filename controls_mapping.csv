@@ -1,0 +1,31 @@
+control_id,control_name,category,iso27001_clause,nist_csf_function,nist_csf_category,status,priority,owner,notes
+CTL-001,Information Security Policy,Governance,A.5.1,GOVERN,GV.PO,Implemented,High,CISO,Policy reviewed annually
+CTL-002,Roles and Responsibilities Defined,Governance,A.5.2,GOVERN,GV.RR,Implemented,High,CISO,
+CTL-003,Segregation of Duties,Governance,A.5.3,GOVERN,GV.RR,Partial,Medium,IT Manager,Needs formal review process
+CTL-004,Third-Party / Supplier Risk Management,Governance,A.5.19,GOVERN,GV.SC,Not Implemented,High,Procurement,No vendor risk register yet
+CTL-005,Asset Inventory Management,Asset Management,A.5.9,IDENTIFY,ID.AM,Implemented,High,IT Manager,
+CTL-006,Data Classification,Asset Management,A.5.12,IDENTIFY,ID.AM,Partial,Medium,Data Owner,Only customer data classified
+CTL-007,Risk Assessment Process,Risk Management,A.5.7,IDENTIFY,ID.RA,Partial,High,CISO,"Annual only, needs continuous process"
+CTL-008,Access Control Policy,Access Control,A.5.15,PROTECT,PR.AA,Implemented,High,IT Manager,
+CTL-009,User Access Reviews,Access Control,A.5.18,PROTECT,PR.AA,Partial,High,IT Manager,Quarterly reviews inconsistent
+CTL-010,Multi-Factor Authentication,Access Control,A.8.5,PROTECT,PR.AA,Implemented,High,IT Manager,Enforced for admin accounts only
+CTL-011,Privileged Access Management,Access Control,A.8.2,PROTECT,PR.AA,Not Implemented,High,IT Manager,No PAM solution deployed
+CTL-012,Security Awareness Training,Human Resources,A.6.3,PROTECT,PR.AT,Implemented,Medium,HR,Annual training completed
+CTL-013,Data Encryption at Rest,Data Protection,A.8.24,PROTECT,PR.DS,Partial,High,IT Manager,"Applied to databases, not file shares"
+CTL-014,Data Encryption in Transit,Data Protection,A.8.24,PROTECT,PR.DS,Implemented,High,IT Manager,TLS 1.2+ enforced
+CTL-015,Backup and Recovery,Data Protection,A.8.13,PROTECT,PR.DS,Implemented,High,IT Manager,"Daily backups, tested quarterly"
+CTL-016,Endpoint Protection / Antivirus,Technical Security,A.8.7,PROTECT,PR.PS,Implemented,Medium,IT Manager,
+CTL-017,Patch Management,Technical Security,A.8.8,PROTECT,PR.PS,Partial,High,IT Manager,"Servers patched, endpoints lag"
+CTL-018,Secure Configuration Baselines,Technical Security,A.8.9,PROTECT,PR.PS,Not Implemented,Medium,IT Manager,No CIS benchmarks applied
+CTL-019,Network Segmentation,Technical Security,A.8.22,PROTECT,PR.IR,Partial,Medium,IT Manager,Guest network isolated only
+CTL-020,Logging and Monitoring,Detection,A.8.15,DETECT,DE.CM,Partial,High,IT Manager,"Logs collected, no SIEM alerting"
+CTL-021,Intrusion Detection,Detection,A.8.16,DETECT,DE.CM,Not Implemented,Medium,IT Manager,
+CTL-022,Vulnerability Scanning,Detection,A.8.8,DETECT,DE.CM,Partial,High,IT Manager,Annual external scan only
+CTL-023,Incident Response Plan,Incident Response,A.5.24,RESPOND,RS.MA,Implemented,High,CISO,"Plan documented, not yet tested"
+CTL-024,Incident Response Testing,Incident Response,A.5.26,RESPOND,RS.MA,Not Implemented,Medium,CISO,No tabletop exercise conducted
+CTL-025,Business Continuity Plan,Resilience,A.5.29,RECOVER,RC.RP,Partial,High,Operations,"Draft exists, not board-approved"
+CTL-026,Disaster Recovery Testing,Resilience,A.5.30,RECOVER,RC.RP,Not Implemented,Medium,IT Manager,
+CTL-027,Physical Security Controls,Physical Security,A.7.1,PROTECT,PR.AA,Implemented,Medium,Facilities,Badge access + CCTV in place
+CTL-028,Change Management Process,Operations,A.8.32,PROTECT,PR.PS,Implemented,Medium,IT Manager,
+CTL-029,Compliance / Legal Requirements Tracking,Governance,A.5.31,GOVERN,GV.OC,Partial,Medium,Legal,"GDPR mapped, others pending"
+CTL-030,Continuous Improvement Review,Governance,A.10.2,GOVERN,GV.PO,Not Implemented,Low,CISO,No formal management review cadence
